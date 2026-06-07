@@ -1,0 +1,38 @@
+@media screen and (max-width: 769px){
+
+
+
+.heading_container h2 {
+  font-size: 32px;
+}
+
+.heading_container p {
+  width: 400px;
+  font-size: 18px;
+  margin-top: 10px;
+}
+.tab_btn {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  column-gap: 30px;
+  row-gap: 5px;
+}
+
+.tab_content {
+  flex-direction: column;
+}
+
+.tab_content img {
+  width: 400px;
+  
+}
+
+.tex_content h3 {
+  font-size: 22px;
+}
+
+
+
+
+
+}
